@@ -1,0 +1,22 @@
+{
+  "name": "环中国自驾路线",
+  "short_name": "自驾路线",
+  "description": "环中国自驾路线导航",
+  "start_url": "./路线图.html",
+  "display": "standalone",
+  "background_color": "#0a0a1a",
+  "theme_color": "#0a0a1a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

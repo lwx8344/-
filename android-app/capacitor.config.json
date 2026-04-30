@@ -1,0 +1,20 @@
+{
+  "appId": "com.roadtrip.china",
+  "appName": "环中国自驾路线",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "backgroundColor": "#0a0a1a",
+      "showSpinner": false
+    },
+    "Geolocation": {
+      "permissions": {
+        "location": true
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+include ':app'
+
+// Capacitor auto-generated settings (DO NOT EDIT)
+apply from: 'capacitor.settings.gradle'
